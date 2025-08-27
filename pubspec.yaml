@@ -1,0 +1,52 @@
+name: football_trivia_app
+description: A Football Trivia Duel App.
+publish_to: "none" # Remove this line if you intend to publish to pub.dev
+
+version: 1.0.0+1
+
+environment:
+  sdk: ">=3.0.0 <4.0.0" # Ensure compatibility with newer Flutter versions
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.6
+
+  # uses-material-design: true
+
+  # Firebase dependencies
+  firebase_core: ^4.0.0 # Initialize Firebase
+  cloud_firestore: ^6.0.0 # Firestore database
+  firebase_auth: ^6.0.1 # Firebase Authentication
+
+  # State management
+  provider: ^6.1.2
+
+  # Audio playback
+  audioplayers: ^6.0.0
+
+  # For generating unique IDs (multiplayer rooms)
+  uuid: ^4.4.0
+
+  # For advanced theming
+  flex_color_scheme: ^8.3.0
+
+  # For rich animations (e.g., trophy)
+  lottie: ^3.1.0
+
+  # For persisting user settings (e.g., display name, theme)
+  shared_preferences: ^2.2.3
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/sounds/beep.mp3
+  # To add assets for the beep sound, uncomment the following:
+  # assets:
+  #   - assets/sounds/beep.mp3 # Make sure to create assets/sounds/beep.mp3

@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "121967621138",
+    "project_id": "football-trivia-224bd",
+    "storage_bucket": "football-trivia-224bd.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:121967621138:android:fb30b960c260baa22a94cb",
+        "android_client_info": {
+          "package_name": "football.TriviaAppGemini"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBiZNMSe59HxCFlh8aulRwHqPQHUr17Y3M"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
